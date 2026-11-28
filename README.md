@@ -1,12 +1,7 @@
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/banner-light.png">
-    <img alt="Weight-Space Programming. MIT CSAIL field guide, lab and benchmark. An LLM reads, repairs and writes raw neural-network weights. No gradient descent. READ, FIX, WRITE." src="assets/readme/banner-dark.png" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/#gh-dark-mode-only"><img src="assets/readme/banner-dark.png" alt="Weight-Space Programming. MIT CSAIL field guide, lab and benchmark. An LLM reads, repairs and writes raw neural-network weights. No gradient descent. READ, FIX, WRITE." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/#gh-light-mode-only"><img src="assets/readme/banner-light.png" alt="Weight-Space Programming. MIT CSAIL field guide, lab and benchmark. An LLM reads, repairs and writes raw neural-network weights. No gradient descent. READ, FIX, WRITE." width="100%" /></a>
 
 <a href="https://weight-space-atlas.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=1100&color=0EA5C6&center=true&vCenter=true&width=860&height=46&lines=Read%2C+repair+and+write+neural-network+weights;No+gradient+descent.+No+training+loop.;0.016%25+of+the+weights+edited%3A+MATH-500+7.9%25+%E2%86%92+48.1%25;An+independent+field+guide%2C+labs+and+audit+of+MIT+CSAIL%27s+result" alt="Read, repair and write neural-network weights. No gradient descent. 0.016% of the weights edited: MATH-500 7.9% to 48.1%. An independent field guide, labs and audit of MIT CSAIL's result.">
@@ -148,13 +143,8 @@
 
 <br>
 
-<a href="https://weight-space-atlas.vercel.app/experiments/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/stats-light.svg">
-    <img alt="Key numbers. 0.016% of Qwen3.5-0.8B edited, 131,072 of 800M weights. MATH-500 7.9 to 48.1%, paper-reported, one seed. Breakout 517.4 hand-compiled against 25.3 for PPO at 500M steps. Ramp climbs 1,024 of 1,024, was 0 of 256. Each NumPy lab runs in under one second." src="assets/readme/stats-dark.svg" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/experiments/#gh-dark-mode-only"><img src="assets/readme/stats-dark.svg" alt="Key numbers. 0.016% of Qwen3.5-0.8B edited, 131,072 of 800M weights. MATH-500 7.9 to 48.1%, paper-reported, one seed. Breakout 517.4 hand-compiled against 25.3 for PPO at 500M steps. Ramp climbs 1,024 of 1,024, was 0 of 256. Each NumPy lab runs in under one second." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/experiments/#gh-light-mode-only"><img src="assets/readme/stats-light.svg" alt="Key numbers. 0.016% of Qwen3.5-0.8B edited, 131,072 of 800M weights. MATH-500 7.9 to 48.1%, paper-reported, one seed. Breakout 517.4 hand-compiled against 25.3 for PPO at 500M steps. Ramp climbs 1,024 of 1,024, was 0 of 256. Each NumPy lab runs in under one second." width="100%" /></a>
 
 <br>
 
@@ -172,13 +162,8 @@
 <br>
 
 <p align="center">
-  <a href="https://weight-space-atlas.vercel.app/prologue/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-      <img alt="Explore the Weight-Space Atlas Prologue" src="assets/readme/divider-dark.svg" width="100%" height="24">
-    </picture>
-  </a>
+  <a href="https://weight-space-atlas.vercel.app/prologue/#gh-dark-mode-only"><img src="assets/readme/divider-dark.svg" alt="Explore the Weight-Space Atlas Prologue" width="100%" height="24" /></a>
+  <a href="https://weight-space-atlas.vercel.app/prologue/#gh-light-mode-only"><img src="assets/readme/divider-light.svg" alt="Explore the Weight-Space Atlas Prologue" width="100%" height="24" /></a>
 </p>
 
 <a id="idea"></a>
@@ -222,13 +207,8 @@ The MIT CSAIL post reports something stranger. A general-purpose frontier LLM (*
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/read/1-pile-of-numbers/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/verbs-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/verbs-light.svg">
-    <img alt="The three verbs of weight-space programming. READ: name a network from its numbers (Exp 1, 2, 3, 7). FIX: remove one direction with a rank-1 edit (Exp 4, 8). WRITE: compile a policy from zero (Exp 5, 6)." src="assets/readme/verbs-dark.svg" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/read/1-pile-of-numbers/#gh-dark-mode-only"><img src="assets/readme/verbs-dark.svg" alt="The three verbs of weight-space programming. READ: name a network from its numbers (Exp 1, 2, 3, 7). FIX: remove one direction with a rank-1 edit (Exp 4, 8). WRITE: compile a policy from zero (Exp 5, 6)." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/read/1-pile-of-numbers/#gh-light-mode-only"><img src="assets/readme/verbs-light.svg" alt="The three verbs of weight-space programming. READ: name a network from its numbers (Exp 1, 2, 3, 7). FIX: remove one direction with a rank-1 edit (Exp 4, 8). WRITE: compile a policy from zero (Exp 5, 6)." width="100%" /></a>
 
 </div>
 
@@ -274,13 +254,8 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/read/1-pile-of-numbers/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/venn-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/venn-light.svg">
-    <img alt="The Weight-Space Programming Triad (READ, FIX, WRITE Venn Diagram): Mechanistic Diagnosis, Symbolic-to-Weight Mapping, Targeted Synthesis, and Native WSP." src="assets/readme/venn-dark.svg" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/read/1-pile-of-numbers/#gh-dark-mode-only"><img src="assets/readme/venn-dark.svg" alt="The Weight-Space Programming Triad (READ, FIX, WRITE Venn Diagram): Mechanistic Diagnosis, Symbolic-to-Weight Mapping, Targeted Synthesis, and Native WSP." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/read/1-pile-of-numbers/#gh-light-mode-only"><img src="assets/readme/venn-light.svg" alt="The Weight-Space Programming Triad (READ, FIX, WRITE Venn Diagram): Mechanistic Diagnosis, Symbolic-to-Weight Mapping, Targeted Synthesis, and Native WSP." width="100%" /></a>
 
 </div>
 
@@ -326,9 +301,8 @@ flowchart TD
 ## 📐 **Architectural Blueprints & System Mechanics**
 
 <p align="center">
-  <a href="https://weight-space-atlas.vercel.app/read/7-how-did-it-do-it/">
-    <img src="assets/wsp-architecture-diagram.png" alt="Weight-Space Programming System Architecture" width="100%" style="border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.4);" />
-  </a>
+  <a href="https://weight-space-atlas.vercel.app/read/7-how-did-it-do-it/#gh-dark-mode-only"><img src="assets/wsp-architecture-dark.svg" alt="Weight-Space Programming System Architecture" width="100%" /></a>
+  <a href="https://weight-space-atlas.vercel.app/read/7-how-did-it-do-it/#gh-light-mode-only"><img src="assets/wsp-architecture-light.svg" alt="Weight-Space Programming System Architecture" width="100%" /></a>
 </p>
 
 ### 1. The Tri-Verb Operational Pipeline (READ · FIX · WRITE)
@@ -412,13 +386,8 @@ flowchart LR
 <br>
 
 <p align="center">
-  <a href="https://weight-space-atlas.vercel.app/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-      <img alt="Open the Live Weight-Space Atlas" src="assets/readme/divider-dark.svg" width="100%" height="24">
-    </picture>
-  </a>
+  <a href="https://weight-space-atlas.vercel.app/#gh-dark-mode-only"><img src="assets/readme/divider-dark.svg" alt="Open the Live Weight-Space Atlas" width="100%" height="24" /></a>
+  <a href="https://weight-space-atlas.vercel.app/#gh-light-mode-only"><img src="assets/readme/divider-light.svg" alt="Open the Live Weight-Space Atlas" width="100%" height="24" /></a>
 </p>
 
 <a id="atlas"></a>
@@ -429,13 +398,8 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/atlas-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/atlas-light.png">
-    <img alt="The atlas landing page: a 3D weight lattice with Read, Fix and Write modes and a delta-W control, next to live MATH-500, token-limit and edited-weight readouts, and cards for the ramp, Go, Qwen and Truth Contract results." src="assets/readme/atlas-dark.png" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/#gh-dark-mode-only"><img src="assets/readme/atlas-dark.png" alt="The atlas landing page: a 3D weight lattice with Read, Fix and Write modes and a delta-W control, next to live MATH-500, token-limit and edited-weight readouts, and cards for the ramp, Go, Qwen and Truth Contract results." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/#gh-light-mode-only"><img src="assets/readme/atlas-light.png" alt="The atlas landing page: a 3D weight lattice with Read, Fix and Write modes and a delta-W control, next to live MATH-500, token-limit and edited-weight readouts, and cards for the ramp, Go, Qwen and Truth Contract results." width="100%" /></a>
 
 <sub>The landing page. <a href="https://weight-space-atlas.vercel.app/">Open it live</a> and hover the lattice to read a weight.</sub>
 
@@ -453,13 +417,8 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/lab/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/atlas-lattice-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/atlas-lattice-light.png">
-    <img alt="Close-up of the atlas weight lattice: a 64 by 64 view of Layer 15 MLP W_gate with Read, Fix and Write toggles, a delta-W slider and live MATH-500, token-limit and edited-weight readouts. A teaching schematic; 7.9% and 48.1% are paper-reported, the path between them is illustrative." src="assets/readme/atlas-lattice-dark.png" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/lab/#gh-dark-mode-only"><img src="assets/readme/atlas-lattice-dark.png" alt="Close-up of the atlas weight lattice: a 64 by 64 view of Layer 15 MLP W_gate with Read, Fix and Write toggles, a delta-W slider and live MATH-500, token-limit and edited-weight readouts. A teaching schematic; 7.9% and 48.1% are paper-reported, the path between them is illustrative." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/lab/#gh-light-mode-only"><img src="assets/readme/atlas-lattice-light.png" alt="Close-up of the atlas weight lattice: a 64 by 64 view of Layer 15 MLP W_gate with Read, Fix and Write toggles, a delta-W slider and live MATH-500, token-limit and edited-weight readouts. A teaching schematic; 7.9% and 48.1% are paper-reported, the path between them is illustrative." width="100%" /></a>
 
 <sub>Teaching schematic. 7.9% and 48.1% are paper-reported; the path between them is illustrative.</sub>
 
@@ -492,13 +451,8 @@ Shortcuts: [Prologue](https://weight-space-atlas.vercel.app/prologue/) · [8 exp
 <br>
 
 <p align="center">
-  <a href="https://weight-space-atlas.vercel.app/read/5-fix/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-      <img alt="Explore Chapter 5: FIX" src="assets/readme/divider-dark.svg" width="100%" height="24">
-    </picture>
-  </a>
+  <a href="https://weight-space-atlas.vercel.app/read/5-fix/#gh-dark-mode-only"><img src="assets/readme/divider-dark.svg" alt="Explore Chapter 5: FIX" width="100%" height="24" /></a>
+  <a href="https://weight-space-atlas.vercel.app/read/5-fix/#gh-light-mode-only"><img src="assets/readme/divider-light.svg" alt="Explore Chapter 5: FIX" width="100%" height="24" /></a>
 </p>
 
 <a id="surgery"></a>
@@ -509,13 +463,8 @@ The flagship result is **Experiment 8**. Qwen3.5-0.8B, running in thinking mode,
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/read/5-fix/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/surgery-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/surgery-light.svg">
-    <img alt="Teaching schematic: a red runaway-loop wave across a field of weights is flattened as a green rank-1 projection sweeps from left to right. W prime equals I minus u u transpose, times W." src="assets/readme/surgery-dark.svg" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/read/5-fix/#gh-dark-mode-only"><img src="assets/readme/surgery-dark.svg" alt="Teaching schematic: a red runaway-loop wave across a field of weights is flattened as a green rank-1 projection sweeps from left to right. W prime equals I minus u u transpose, times W." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/read/5-fix/#gh-light-mode-only"><img src="assets/readme/surgery-light.svg" alt="Teaching schematic: a red runaway-loop wave across a field of weights is flattened as a green rank-1 projection sweeps from left to right. W prime equals I minus u u transpose, times W." width="100%" /></a>
 
 <sub>🟨 A teaching schematic, not model data. Only the endpoints in the table below are paper-reported. <a href="https://weight-space-atlas.vercel.app/read/5-fix/">Read Ch 5, FIX →</a></sub>
 
@@ -572,13 +521,8 @@ sequenceDiagram
 <br>
 
 <p align="center">
-  <a href="https://weight-space-atlas.vercel.app/read/12-hets-lab/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-      <img alt="Explore Chapter 12: Het's Lab" src="assets/readme/divider-dark.svg" width="100%" height="24">
-    </picture>
-  </a>
+  <a href="https://weight-space-atlas.vercel.app/read/12-hets-lab/#gh-dark-mode-only"><img src="assets/readme/divider-dark.svg" alt="Explore Chapter 12: Het's Lab" width="100%" height="24" /></a>
+  <a href="https://weight-space-atlas.vercel.app/read/12-hets-lab/#gh-light-mode-only"><img src="assets/readme/divider-light.svg" alt="Explore Chapter 12: Het's Lab" width="100%" height="24" /></a>
 </p>
 
 <a id="quickstart"></a>
@@ -655,13 +599,8 @@ No training run produced those numbers. A rule was written down and the weights 
 <br>
 
 <p align="center">
-  <a href="https://weight-space-atlas.vercel.app/experiments/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-      <img alt="Explore all 8 Experiments" src="assets/readme/divider-dark.svg" width="100%" height="24">
-    </picture>
-  </a>
+  <a href="https://weight-space-atlas.vercel.app/experiments/#gh-dark-mode-only"><img src="assets/readme/divider-dark.svg" alt="Explore all 8 Experiments" width="100%" height="24" /></a>
+  <a href="https://weight-space-atlas.vercel.app/experiments/#gh-light-mode-only"><img src="assets/readme/divider-light.svg" alt="Explore all 8 Experiments" width="100%" height="24" /></a>
 </p>
 
 <a id="experiments"></a>
@@ -672,13 +611,8 @@ Every number is from the [original post](https://rikiyat.github.io/blog/weight-s
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/experiments/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/quadrant-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/quadrant-light.svg">
-    <img alt="The 8 WSP Experiments Quadrant Chart: Execution Access (Zero Forward Passes to 50 Forward Passes) vs Parameter Scale (Toy MLP 17K to Transformer Scale 800M)." src="assets/readme/quadrant-dark.svg" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/experiments/#gh-dark-mode-only"><img src="assets/readme/quadrant-dark.svg" alt="The 8 WSP Experiments Quadrant Chart: Execution Access (Zero Forward Passes to 50 Forward Passes) vs Parameter Scale (Toy MLP 17K to Transformer Scale 800M)." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/experiments/#gh-light-mode-only"><img src="assets/readme/quadrant-light.svg" alt="The 8 WSP Experiments Quadrant Chart: Execution Access (Zero Forward Passes to 50 Forward Passes) vs Parameter Scale (Toy MLP 17K to Transformer Scale 800M)." width="100%" /></a>
 
 </div>
 
@@ -735,13 +669,8 @@ The authors' own reading: editing weights "could remove an obstacle that hid an 
 <br>
 
 <p align="center">
-  <a href="https://weight-space-atlas.vercel.app/read/7-how-did-it-do-it/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-      <img alt="Explore the Mathematical Foundations" src="assets/readme/divider-dark.svg" width="100%" height="24">
-    </picture>
-  </a>
+  <a href="https://weight-space-atlas.vercel.app/read/7-how-did-it-do-it/#gh-dark-mode-only"><img src="assets/readme/divider-dark.svg" alt="Explore the Mathematical Foundations" width="100%" height="24" /></a>
+  <a href="https://weight-space-atlas.vercel.app/read/7-how-did-it-do-it/#gh-light-mode-only"><img src="assets/readme/divider-light.svg" alt="Explore the Mathematical Foundations" width="100%" height="24" /></a>
 </p>
 
 <a id="math"></a>
@@ -779,13 +708,8 @@ $$\mathrm{score} = \frac{\lVert W_{QK}^{(2)} W_{OV}^{(1)} \rVert_F}{\lVert W_{QK
 <br>
 
 <p align="center">
-  <a href="https://weight-space-atlas.vercel.app/read/8-measured-vs-anecdote/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-      <img alt="Explore Chapter 8: Measured vs Anecdote" src="assets/readme/divider-dark.svg" width="100%" height="24">
-    </picture>
-  </a>
+  <a href="https://weight-space-atlas.vercel.app/read/8-measured-vs-anecdote/#gh-dark-mode-only"><img src="assets/readme/divider-dark.svg" alt="Explore Chapter 8: Measured vs Anecdote" width="100%" height="24" /></a>
+  <a href="https://weight-space-atlas.vercel.app/read/8-measured-vs-anecdote/#gh-light-mode-only"><img src="assets/readme/divider-light.svg" alt="Explore Chapter 8: Measured vs Anecdote" width="100%" height="24" /></a>
 </p>
 
 <a id="evidence"></a>
@@ -795,13 +719,8 @@ $$\mathrm{score} = \frac{\lVert W_{QK}^{(2)} W_{OV}^{(1)} \rVert_F}{\lVert W_{QK
 WSP is exciting and **very early**; the authors themselves call these results *sparks*. This repo's rule is simple: **every number carries exactly one badge, and the caveats sit next to the headline.**
 
 <div align="center">
-  <a href="https://weight-space-atlas.vercel.app/about/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/truth-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/readme/truth-light.svg">
-      <img alt="The 4-tier Epistemic Truth Contract: Paper-reported, Independent review, Teaching schematic, and Speculation." src="assets/readme/truth-dark.svg" width="100%">
-    </picture>
-  </a>
+  <a href="https://weight-space-atlas.vercel.app/about/#gh-dark-mode-only"><img src="assets/readme/truth-dark.svg" alt="The 4-tier Epistemic Truth Contract: Paper-reported, Independent review, Teaching schematic, and Speculation." width="100%" /></a>
+  <a href="https://weight-space-atlas.vercel.app/about/#gh-light-mode-only"><img src="assets/readme/truth-light.svg" alt="The 4-tier Epistemic Truth Contract: Paper-reported, Independent review, Teaching schematic, and Speculation." width="100%" /></a>
 </div>
 
 | Badge | Tier | What it means |
@@ -846,13 +765,8 @@ Everything unresolved is tracked publicly in the **[Honesty Ledger](research/ope
 <br>
 
 <p align="center">
-  <a href="https://github.com/Hunterdii/weight-space-programming-explained/blob/main/bench/WSP-Bench-Lite.md">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-      <img alt="Explore WSP-Bench-Lite Specification" src="assets/readme/divider-dark.svg" width="100%" height="24">
-    </picture>
-  </a>
+  <a href="https://github.com/Hunterdii/weight-space-programming-explained/blob/main/bench/WSP-Bench-Lite.md#gh-dark-mode-only"><img src="assets/readme/divider-dark.svg" alt="Explore WSP-Bench-Lite Specification" width="100%" height="24" /></a>
+  <a href="https://github.com/Hunterdii/weight-space-programming-explained/blob/main/bench/WSP-Bench-Lite.md#gh-light-mode-only"><img src="assets/readme/divider-light.svg" alt="Explore WSP-Bench-Lite Specification" width="100%" height="24" /></a>
 </p>
 
 <a id="bench"></a>
@@ -904,13 +818,8 @@ Sparsity is the blast radius; drift is measured on frozen, task-unrelated probe 
 <br>
 
 <p align="center">
-  <a href="https://weight-space-atlas.vercel.app/read/2-how-weights-are-written/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-      <img alt="Explore Chapter 2: How Weights Get Written" src="assets/readme/divider-dark.svg" width="100%" height="24">
-    </picture>
-  </a>
+  <a href="https://weight-space-atlas.vercel.app/read/2-how-weights-are-written/#gh-dark-mode-only"><img src="assets/readme/divider-dark.svg" alt="Explore Chapter 2: How Weights Get Written" width="100%" height="24" /></a>
+  <a href="https://weight-space-atlas.vercel.app/read/2-how-weights-are-written/#gh-light-mode-only"><img src="assets/readme/divider-light.svg" alt="Explore Chapter 2: How Weights Get Written" width="100%" height="24" /></a>
 </p>
 
 <a id="context"></a>
@@ -945,13 +854,8 @@ timeline
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/repo-tree-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/repo-tree-light.svg">
-    <img alt="Repository directory tree of weight-space-programming-explained showing src/app (26 static routes), src/components (chapters, content, figures, M1-M15 modules, site, ui), src/content, public/labs, scripts, and paper." src="assets/readme/repo-tree-dark.svg" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/#gh-dark-mode-only"><img src="assets/readme/repo-tree-dark.svg" alt="Repository directory tree of weight-space-programming-explained showing src/app (26 static routes), src/components (chapters, content, figures, M1-M15 modules, site, ui), src/content, public/labs, scripts, and paper." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/#gh-light-mode-only"><img src="assets/readme/repo-tree-light.svg" alt="Repository directory tree of weight-space-programming-explained showing src/app (26 static routes), src/components (chapters, content, figures, M1-M15 modules, site, ui), src/content, public/labs, scripts, and paper." width="100%" /></a>
 
 </div>
 
@@ -1002,13 +906,8 @@ weight-space-programming-explained/
 <br>
 
 <p align="center">
-  <a href="https://weight-space-atlas.vercel.app/faq/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-      <img alt="Explore the Interactive FAQ on the Atlas" src="assets/readme/divider-dark.svg" width="100%" height="24">
-    </picture>
-  </a>
+  <a href="https://weight-space-atlas.vercel.app/faq/#gh-dark-mode-only"><img src="assets/readme/divider-dark.svg" alt="Explore the Interactive FAQ on the Atlas" width="100%" height="24" /></a>
+  <a href="https://weight-space-atlas.vercel.app/faq/#gh-light-mode-only"><img src="assets/readme/divider-light.svg" alt="Explore the Interactive FAQ on the Atlas" width="100%" height="24" /></a>
 </p>
 
 <a id="faq"></a>
@@ -1123,21 +1022,15 @@ GitHub's **Cite this repository** button reads [`CITATION.cff`](CITATION.cff). -
 
 <!-- <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ribbon-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/ribbon-light.svg">
-    <img alt="Weight Space Programming. Weights are code: an atlas of the program. Manifolds, projections, inspectors. weight-space-atlas.vercel.app" src="assets/readme/ribbon-dark.svg" width="100%">
-  </picture>
-</a> -->
+<a href="https://weight-space-atlas.vercel.app/#gh-dark-mode-only"><img src="assets/readme/ribbon-dark.svg" alt="Weight Space Programming. Weights are code: an atlas of the program. Manifolds, projections, inspectors. weight-space-atlas.vercel.app" width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/#gh-light-mode-only"><img src="assets/readme/ribbon-light.svg" alt="Weight Space Programming. Weights are code: an atlas of the program. Manifolds, projections, inspectors. weight-space-atlas.vercel.app" width="100%" /></a> -->
 
 <!-- <br><br> -->
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/lab/">
-  <img alt="Weights are code. Edit 0.016% of an 800M-parameter model. No backprop. No fine-tuning. No GPU cluster. READ, FIX, WRITE. MATH-500 7.9% to 48.1%, 131,072 params." src="assets/readme/weights-are-code.png" width="100%">
-</a>
+<a href="https://weight-space-atlas.vercel.app/lab/#gh-dark-mode-only"><img src="assets/readme/weights-are-code-dark.svg" alt="Weights are code. Edit 0.016% of an 800M-parameter model. No backprop. No fine-tuning. No GPU cluster. READ, FIX, WRITE. MATH-500 7.9% to 48.1%, 131,072 params." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/lab/#gh-light-mode-only"><img src="assets/readme/weights-are-code-light.svg" alt="Weights are code. Edit 0.016% of an 800M-parameter model. No backprop. No fine-tuning. No GPU cluster. READ, FIX, WRITE. MATH-500 7.9% to 48.1%, 131,072 params." width="100%" /></a>
 
 <br>
 
@@ -1145,13 +1038,8 @@ GitHub's **Cite this repository** button reads [`CITATION.cff`](CITATION.cff). -
 
 **⭐ If this made weights feel less like a black box, a star helps others find it. ⭐**
 
-<a href="https://star-history.com/#Hunterdii/weight-space-programming-explained&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Hunterdii/weight-space-programming-explained&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Hunterdii/weight-space-programming-explained&type=Date" />
-    <img alt="Star history chart" src="https://api.star-history.com/svg?repos=Hunterdii/weight-space-programming-explained&type=Date" width="70%" />
-  </picture>
-</a>
+<a href="https://star-history.com/#Hunterdii/weight-space-programming-explained&Date#gh-dark-mode-only"><img src="https://api.star-history.com/svg?repos=Hunterdii/weight-space-programming-explained&type=Date&theme=dark" alt="Star history chart" width="70%" /></a>
+<a href="https://star-history.com/#Hunterdii/weight-space-programming-explained&Date#gh-light-mode-only"><img src="https://api.star-history.com/svg?repos=Hunterdii/weight-space-programming-explained&type=Date" alt="Star history chart" width="70%" /></a>
 
 <sub>Curated by <a href="https://github.com/Hunterdii"><b>Het Patel (@Hunterdii)</b></a>, student · <a href="https://www.linkedin.com/in/patel-hetkumar-sandipbhai-8b110525a/">LinkedIn</a> · <a href="https://github.com/sponsors/Hunterdii">Sponsor</a> · Deployed at <a href="https://weight-space-atlas.vercel.app/">weight-space-atlas.vercel.app</a></sub>
 

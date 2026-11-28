@@ -1,12 +1,7 @@
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/banner-light.svg">
-    <img alt="Weights Are Code. The source of the Weight-Space Atlas: an interactive field guide to LLMs that read, repair and write neural-network weights. READ, FIX, WRITE." src="assets/readme/banner-dark.svg" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/#gh-dark-mode-only"><img src="assets/readme/banner-dark.svg" alt="Weights Are Code. The source of the Weight-Space Atlas: an interactive field guide to LLMs that read, repair and write neural-network weights. READ, FIX, WRITE." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/#gh-light-mode-only"><img src="assets/readme/banner-light.svg" alt="Weights Are Code. The source of the Weight-Space Atlas: an interactive field guide to LLMs that read, repair and write neural-network weights. READ, FIX, WRITE." width="100%" /></a>
 
 <br>
 
@@ -142,13 +137,8 @@
   <a href="#contribute">Contribute</a>
 </h4>
 
-<a href="https://weight-space-atlas.vercel.app/experiments/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/stats-light.svg">
-    <img alt="The atlas by the numbers: 26 static routes, 13 chapters, 15 interactive modules, 5 reading levels, 4 Python labs, 13 vector figures, 0 backend servers." src="assets/readme/stats-dark.svg" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/experiments/#gh-dark-mode-only"><img src="assets/readme/stats-dark.svg" alt="The atlas by the numbers: 26 static routes, 13 chapters, 15 interactive modules, 5 reading levels, 4 Python labs, 13 vector figures, 0 backend servers." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/experiments/#gh-light-mode-only"><img src="assets/readme/stats-light.svg" alt="The atlas by the numbers: 26 static routes, 13 chapters, 15 interactive modules, 5 reading levels, 4 Python labs, 13 vector figures, 0 backend servers." width="100%" /></a>
 
 </div>
 
@@ -165,13 +155,8 @@
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/read/1-pile-of-numbers/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/two-ways-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/two-ways-light.svg">
-    <img alt="Two ways to change a neural network. The old way: show it data, measure the mistakes, nudge every number, repeat. The new idea: hand an LLM the raw numbers, it works out what each part does, edits only the numbers that matter, then you check the result." src="assets/readme/two-ways-dark.svg" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/read/1-pile-of-numbers/#gh-dark-mode-only"><img src="assets/readme/two-ways-dark.svg" alt="Two ways to change a neural network. The old way: show it data, measure the mistakes, nudge every number, repeat. The new idea: hand an LLM the raw numbers, it works out what each part does, edits only the numbers that matter, then you check the result." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/read/1-pile-of-numbers/#gh-light-mode-only"><img src="assets/readme/two-ways-light.svg" alt="Two ways to change a neural network. The old way: show it data, measure the mistakes, nudge every number, repeat. The new idea: hand an LLM the raw numbers, it works out what each part does, edits only the numbers that matter, then you check the result." width="100%" /></a>
 
 </div>
 
@@ -284,13 +269,8 @@ The design is deliberately boring in the right places: **content is typed data, 
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/about/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/architecture-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/architecture-light.svg">
-    <img alt="Architecture in five layers: typed content in src/content, build-time scripts, React renderers in src/components, 26 static routes in src/app, and a static export deployed to Vercel, Netlify or GitHub Pages. Zustand state and the public folder sit beside the layers." src="assets/readme/architecture-dark.svg" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/about/#gh-dark-mode-only"><img src="assets/readme/architecture-dark.svg" alt="Architecture in five layers: typed content in src/content, build-time scripts, React renderers in src/components, 26 static routes in src/app, and a static export deployed to Vercel, Netlify or GitHub Pages. Zustand state and the public folder sit beside the layers." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/about/#gh-light-mode-only"><img src="assets/readme/architecture-light.svg" alt="Architecture in five layers: typed content in src/content, build-time scripts, React renderers in src/components, 26 static routes in src/app, and a static export deployed to Vercel, Netlify or GitHub Pages. Zustand state and the public folder sit beside the layers." width="100%" /></a>
 
 </div>
 
@@ -401,13 +381,8 @@ The output is plain files, so it runs anywhere. Three hosts are pre-configured:
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/repo-tree-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/repo-tree-light.svg">
-    <img alt="Repository directory tree of weight-space-programming-explained showing src/app (26 static routes), src/components (chapters, content, figures, M1-M15 modules, site, ui), src/content, public/labs, scripts, and paper." src="assets/readme/repo-tree-dark.svg" width="100%">
-  </picture>
-</a>
+<a href="https://weight-space-atlas.vercel.app/#gh-dark-mode-only"><img src="assets/readme/repo-tree-dark.svg" alt="Repository directory tree of weight-space-programming-explained showing src/app (26 static routes), src/components (chapters, content, figures, M1-M15 modules, site, ui), src/content, public/labs, scripts, and paper." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/#gh-light-mode-only"><img src="assets/readme/repo-tree-light.svg" alt="Repository directory tree of weight-space-programming-explained showing src/app (26 static routes), src/components (chapters, content, figures, M1-M15 modules, site, ui), src/content, public/labs, scripts, and paper." width="100%" /></a>
 
 </div>
 
@@ -760,32 +735,21 @@ Cheap, targeted weight edits could in principle strip guardrails or plant backdo
 
 <!-- <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/lab/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/verbs-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/verbs-light.svg">
-    <img alt="Weights are code. Open the live atlas." src="assets/readme/verbs-dark.svg" width="100%">
-  </picture>
-</a> -->
+<a href="https://weight-space-atlas.vercel.app/lab/#gh-dark-mode-only"><img src="assets/readme/verbs-dark.svg" alt="Weights are code. Open the live atlas." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/lab/#gh-light-mode-only"><img src="assets/readme/verbs-light.svg" alt="Weights are code. Open the live atlas." width="100%" /></a> -->
 
 <div align="center">
 
-<a href="https://weight-space-atlas.vercel.app/lab/">
-  <img alt="Weights are code. Edit 0.016% of an 800M-parameter model. No backprop. No fine-tuning. No GPU cluster. READ, FIX, WRITE. MATH-500 7.9% to 48.1%, 131,072 params." src="assets/readme/weights-are-code.png" width="100%">
-</a>
+<a href="https://weight-space-atlas.vercel.app/lab/#gh-dark-mode-only"><img src="assets/readme/weights-are-code-dark.svg" alt="Weights are code. Edit 0.016% of an 800M-parameter model. No backprop. No fine-tuning. No GPU cluster. READ, FIX, WRITE. MATH-500 7.9% to 48.1%, 131,072 params." width="100%" /></a>
+<a href="https://weight-space-atlas.vercel.app/lab/#gh-light-mode-only"><img src="assets/readme/weights-are-code-light.svg" alt="Weights are code. Edit 0.016% of an 800M-parameter model. No backprop. No fine-tuning. No GPU cluster. READ, FIX, WRITE. MATH-500 7.9% to 48.1%, 131,072 params." width="100%" /></a>
 
 
 **Built with intellectual honesty, mathematical rigour and open science.**
 
 **⭐ If this made weights feel less like a black box, a star helps others find it. ⭐**
 
-<!-- <a href="https://star-history.com/#Hunterdii/weights-are-code&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Hunterdii/weights-are-code&type=Date&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Hunterdii/weights-are-code&type=Date">
-    <img alt="Star history chart" src="https://api.star-history.com/svg?repos=Hunterdii/weights-are-code&type=Date" width="70%">
-  </picture>
-</a> -->
+<!-- <a href="https://star-history.com/#Hunterdii/weights-are-code&Date#gh-dark-mode-only"><img src="https://api.star-history.com/svg?repos=Hunterdii/weights-are-code&type=Date&theme=dark" alt="Star history chart" width="70%" /></a>
+ <a href="https://star-history.com/#Hunterdii/weights-are-code&Date#gh-light-mode-only"><img src="https://api.star-history.com/svg?repos=Hunterdii/weights-are-code&type=Date" alt="Star history chart" width="70%" /></a> -->
 
 <sub>Curated by <a href="https://github.com/Hunterdii"><b>Het Patel (@Hunterdii)</b></a> · <a href="https://www.linkedin.com/in/patel-hetkumar-sandipbhai-8b110525a/">LinkedIn</a> · <a href="https://github.com/sponsors/Hunterdii">Sponsor</a> · Live at <a href="https://weight-space-atlas.vercel.app/">weight-space-atlas.vercel.app</a></sub>
 
